@@ -1,4 +1,9 @@
 fn main() {
-    let x: f64 = 3.0 * (2 as f64);
-    println!("{}", x);
+    let mut tester = String::from("this is a test");
+
+    let mut word = tester.split_whitespace();
+    println!("{}", tester);
+    println!("{:?}", word.next().unwrap());
+
+
 }

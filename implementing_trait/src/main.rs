@@ -1,0 +1,19 @@
+use aggregator::{SocialPost, Summary};
+
+fn main() {
+    let post = SocialPost {
+        username: String::from("horse_ebooks"),
+        content: String::from("unfortunately, as you probably alredy know, people",
+        ),
+        reply: false,
+        repost: false,
+    };
+    println!("1 new post: {}", post.summarize());
+    let article = NewsArticle {
+        headline: String::from("Penguins win the Stanely Cup Championship!"),
+        location: String::from("Pittsburgh, PA, USA"),
+        author: String::from("Iceburgh"),
+        content: String::from("The Pittsburg Penguins once again are the best hockey team in the NHL.",),
+    };
+    println!("New article available! {}", article.summarize());
+}
